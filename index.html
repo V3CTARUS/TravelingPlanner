@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Route Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-animation"></div>
+
+<header>
+    <h1>🌍 Smart Route Planner</h1>
+    <p>Find the shortest route using Dijkstra's Algorithm 🚀</p>
+</header>
+
+<div class="container">
+
+    <div class="glass-card">
+        <h2>🗺️ Plan Your Journey</h2>
+
+        <label>📍 Source City</label>
+        <select id="source">
+            <option>Delhi</option>
+            <option>Mumbai</option>
+            <option>Chandigarh</option>
+            <option>Jaipur</option>
+            <option>Bangalore</option>
+        </select>
+
+        <label>🎯 Destination City</label>
+        <select id="destination">
+            <option>Mumbai</option>
+            <option>Delhi</option>
+            <option>Chandigarh</option>
+            <option>Jaipur</option>
+            <option>Bangalore</option>
+        </select>
+
+        <button onclick="findRoute()">
+            ✈️ Find Best Route
+        </button>
+    </div>
+
+    <div class="result-card">
+        <h2>📊 Route Details</h2>
+
+        <div id="route">
+            Select cities and click the button.
+        </div>
+    </div>
+
+</div>
+
+<section class="features">
+
+    <div class="feature">
+        🌆 Cities
+    </div>
+
+    <div class="feature">
+        🚄 Fast Routes
+    </div>
+
+    <div class="feature">
+        📍 Dijkstra Algorithm
+    </div>
+
+    <div class="feature">
+        ⚡ Real Time Planning
+    </div>
+
+</section>
+
+<footer>
+    Made with ❤️ using HTML, CSS, JS & C++
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
